@@ -28,7 +28,8 @@ title: Haoyu Zhang
           <li><a href="mailto:zhang.hy.2019@gmail.com"><i class="fas fa-envelope big-icon"></i></a></li>
           <li><a href="https://scholar.google.com/citations?hl=zh-CN&user=HGPmq2YAAAAJ" target="_blank" rel="noopener"><i class="fas fa-graduation-cap big-icon"></i></a></li>
           <li><a href="https://github.com/Hyu-Zhang" target="_blank" rel="noopener"><i class="fab fa-github big-icon"></i></a></li>
-          <li><a href="assets/Academic_CV.pdf" target="_blank" rel="noopener"><i class="far fa-file-lines big-icon"></i></a></li>
+          {% assign cv = site.static_files | where: "path", "/assets/Academic_CV.pdf" | first -%}
+          <li><a href="assets/Academic_CV.pdf?v={{ cv.modified_time | date: '%s' }}" target="_blank" rel="noopener"><i class="far fa-file-lines big-icon"></i></a></li>
         </ul>
       </div>
     </div>
@@ -41,7 +42,7 @@ title: Haoyu Zhang
             <div class="col-12 about-main">
               <p>I am <strong>Haoyu Zhang</strong> (张昊宇), a Ph.D. candidate at the School of Computer Science and Technology, <a href="https://www.hitsz.edu.cn/" target="_blank" rel="noopener">Harbin Institute of Technology (Shenzhen)</a>, under the supervision of <a href="https://liqiangnie.github.io/" target="_blank" rel="noopener">Prof. Liqiang Nie</a>, <a href="https://scholar.google.com/citations?user=o_DllmIAAAAJ&hl=zh-CN" target="_blank" rel="noopener">Prof. Yaowei Wang</a>, and <a href="https://mengliu1991.github.io/" target="_blank" rel="noopener">Prof. Meng Liu</a>. Prior to this, I received my M.S. degree from the School of Computer Science and Technology at <a href="https://www.sdu.edu.cn/" target="_blank" rel="noopener">Shandong University</a>, where I was advised by Prof. Liqiang Nie and Prof. Meng Liu.</p>
 
-              <p>My research interests include multimodal retrieval, egocentric vision, and spatial intelligence. To date, I have published more than 10 papers in leading CCF-A conferences and journals, including IEEE TPAMI, ACM TOIS, CVPR, ICML, NeurIPS, AAAI, and ACM MM. I have also achieved strong results in international CVPR challenges, securing 9 first-place finishes, 2 second-place finishes, and 3 third-place finishes.</p>
+              <p>My research interests include multimodal retrieval, egocentric vision, and spatial intelligence. To date, I have published more than 10 papers in leading CCF-A conferences and journals, including IEEE TPAMI, IEEE TMM, ACM TOIS, CVPR, ICML, NeurIPS, and AAAI. I have also achieved strong results in international CVPR challenges, securing 9 first-place finishes, 2 second-place finishes, and 3 third-place finishes.</p>
 
               <div class="research-block">
                 <details>
@@ -65,7 +66,7 @@ title: Haoyu Zhang
                   <ul class="research-bullets">
                     <li>Vision-Language Navigation: <a href="https://arxiv.org/pdf/2606.07244">Trajectory Waypoint</a> (MM’26)</li>
                     <li>Indoor Spatial Reasoning: <a href="https://arxiv.org/pdf/2506.03642">SpaceEra</a> (NeurIPS’25), <a href="https://arxiv.org/pdf/2607.01784">SpaceEra++</a> (TPAMI’26)</li>
-                    <li>Low-Altitude Benchmark: <a href="https://arxiv.org/pdf/2606.27876">SpatialUAV</a></li>
+                    <li>Low-Altitude Benchmark: <a href="https://arxiv.org/pdf/2606.27876">SpatialUAV</a> (TMM’26)</li>
                   </ul>
                 </details>
               </div>
@@ -84,6 +85,7 @@ title: Haoyu Zhang
               </div>
               <div class="section-body">
                 <ul class="news-list">
+                  <li>[2026/12] <em>SpatialUAV: Benchmarking Spatial Intelligence for Low-Altitude UAV Perception, Collaboration, and Motion</em> accepted by <strong>IEEE TMM 2026</strong>.</li>
                   <li>[2026/12] <em>EpiSelect: Episodic Memory-Based Selection for Long Video Moment Localization</em> is available on <a href="https://arxiv.org/abs/2612.07317" target="_blank" rel="noopener">arXiv</a>.</li>
                   <li>[2026/09] <em>From Where to How: Continuous 4D Interaction Forecasting from Egocentric Video</em> is available on <a href="https://arxiv.org/abs/2609.08636" target="_blank" rel="noopener">arXiv</a>.</li>
                   <li>[2026/06] <em>Beyond Waypoints: A Trajectory-Centric Waypointing Paradigm for Vision-Language Navigation</em> accepted by <strong>ACM MM 2026</strong>.</li>
@@ -115,7 +117,7 @@ title: Haoyu Zhang
               <ol class="pub-list">
                 <li><img class="pub-thumb" src="assets/img/publications/episelect.png" alt="EpiSelect paper figure"><div><strong>EpiSelect: Episodic Memory-Based Selection for Long Video Moment Localization</strong><br>Yisen Feng, <strong>Haoyu Zhang</strong>, Meng Liu, Qiaohui Chu, Weili Guan, Liqiang Nie<br>arXiv 2612.07317, 2026<br><a href="https://arxiv.org/abs/2612.07317">[Paper]</a> <a href="https://github.com/Yisen-Feng/EpiSelect">[Code]</a></div></li>
                 <li><img class="pub-thumb" src="assets/img/publications/from-where-to-how.png" alt="From Where to How paper figure"><div><strong>From Where to How: Continuous 4D Interaction Forecasting from Egocentric Video</strong><br>Qiaohui Chu, <strong>Haoyu Zhang</strong>, Meng Liu, Haoxiang Shi, Dongmei Jiang, Liqiang Nie<br>arXiv 2609.08636, 2026<br><a href="https://arxiv.org/abs/2609.08636">[Paper]</a> <a href="https://github.com/CorrineQiu/from-where-to-how">[Code]</a> <a href="https://corrineqiu.github.io/from-where-to-how/">[Project]</a></div></li>
-                <li><img class="pub-thumb" src="assets/img/publications/spatialuav.jpeg" alt="SpatialUAV paper figure"><div><strong>SpatialUAV: Benchmarking Spatial Intelligence for Low-Altitude UAV Perception, Collaboration, and Motion</strong><br><strong>Haoyu Zhang</strong>, Meng Liu, Qianlong Xiang, Kun Wang, Yaowei Wang, Liqiang Nie<br>arXiv 2606.27876, 2026<br><a href="https://arxiv.org/abs/2606.27876">[Paper]</a> <a href="https://github.com/Hyu-Zhang/SpatialUAV">[Code]</a> <a href="https://huggingface.co/datasets/Hyu-Zhang/SpatialUAV">[Data]</a> <a href="https://mp.weixin.qq.com/s/n36ivwZlKW32-hzyGoTO9g">[Wechat]</a></div></li>
+                <li><img class="pub-thumb" src="assets/img/publications/spatialuav.jpeg" alt="SpatialUAV paper figure"><div><strong>SpatialUAV: Benchmarking Spatial Intelligence for Low-Altitude UAV Perception, Collaboration, and Motion</strong><br><strong>Haoyu Zhang</strong>, Meng Liu, Qianlong Xiang, Kun Wang, Yaowei Wang, Liqiang Nie<br>IEEE TMM 2026, CCF-A<br><a href="https://arxiv.org/abs/2606.27876">[Paper]</a> <a href="https://github.com/Hyu-Zhang/SpatialUAV">[Code]</a> <a href="https://huggingface.co/datasets/Hyu-Zhang/SpatialUAV">[Data]</a> <a href="https://mp.weixin.qq.com/s/n36ivwZlKW32-hzyGoTO9g">[Wechat]</a></div></li>
                 <li><img class="pub-thumb" src="assets/img/publications/unicvr.png" alt="UniCVR paper figure"><div><strong>UniCVR: From Alignment to Reranking for Unified Zero-Shot Composed Visual Retrieval</strong><br>Haokun Wen, Xuemeng Song, <strong>Haoyu Zhang</strong>, Weili Guan, Xiangyu Zhao, Liqiang Nie<br>arXiv 2604.20318, 2026<br><a href="https://arxiv.org/abs/2604.20318">[Paper]</a></div></li>
                 <li><img class="pub-thumb" src="assets/img/publications/tina-plus.png" alt="TINA+ paper figure"><div><strong>TINA+: Probing Residual Visual Knowledge in Unlearned Diffusion Models via Diffusion-Consistent Text-Free Inversion</strong><br>Qianlong Xiang, Miao Zhang, Kun Wang, <strong>Haoyu Zhang</strong>, Junhui Hou, Liqiang Nie<br>arXiv 2608.17747, 2026<br><a href="https://arxiv.org/abs/2608.17747">[Paper]</a> <a href="https://github.com/qianlong0502/TINA-Plus">[Code]</a> <a href="https://qianlong0502.github.io/TINA-Plus-Homepage/">[Project]</a></div></li>
                 <li><img class="pub-thumb" src="assets/img/publications/beyond-waypoints.jpeg" alt="Beyond Waypoints paper figure"><div><strong>Beyond Waypoints: A Trajectory-Centric Waypointing Paradigm for Vision-Language Navigation</strong><br>Haoxiang Shi, Xiang Deng, <strong>Haoyu Zhang</strong>, Qiaohui Chu, Yaowei Wang, Liqiang Nie<br>ACM MM 2026, CCF-A<br><a href="https://arxiv.org/abs/2606.07244">[Paper]</a> <a href="https://github.com/iLearn-Lab/MM26-BeyondWP">[Code]</a></div></li>
@@ -165,6 +167,7 @@ title: Haoyu Zhang
           <div class="section-heading mb-3 d-flex flex-column align-items-center align-items-lg-start"><h1 class="mb-0">Awards</h1></div>
           <ul class="award-list">
             <li><i class="fas fa-medal award-medal"></i><span>National Scholarship, 2026</span></li>
+            <li><i class="fas fa-medal award-medal"></i><span>Everlasting Talent Award, 2026</span></li>
             <li><i class="fas fa-medal award-medal"></i><span>Best Oral Presentation Award at PolyU COMP-HIT (Shenzhen) CST Research Student Conference, 2026</span></li>
             <li><i class="fas fa-medal award-medal"></i><span>Chunhui Innovation Achievement Award, 2026</span></li>
             <li><i class="fas fa-medal award-medal"></i><span>Heilongjiang Provincial Model Student, 2025</span></li>
