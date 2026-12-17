@@ -169,7 +169,7 @@ title: Haoyu Zhang
             <li><i class="fas fa-medal award-medal"></i><span>National Scholarship, 2026</span></li>
             <li><i class="fas fa-medal award-medal"></i><span>Everlasting Talent Award, 2026</span></li>
             <li><i class="fas fa-medal award-medal"></i><span>Best Oral Presentation Award at PolyU COMP-HIT (Shenzhen) CST Research Student Conference, 2026</span></li>
-            <li><i class="fas fa-medal award-medal"></i><span>Chunhui Innovation Achievement Award, 2026</span></li>
+            <li><i class="fas fa-medal award-medal"></i><span>Chunhui Innovation Achievement Award, 2026 (HIT’s top science and technology award)</span></li>
             <li><i class="fas fa-medal award-medal"></i><span>Heilongjiang Provincial Model Student, 2025</span></li>
             <li><i class="fas fa-medal award-medal"></i><span>Tat-Seng Chua Scholarship, 2025</span></li>
             <li><i class="fas fa-medal award-medal"></i><span>NeurIPS Scholar Award, 2025</span></li>
